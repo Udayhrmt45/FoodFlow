@@ -1,0 +1,76 @@
+
+# ==========================================
+# ENVIRONMENT VARIABLES AND SECRETS
+# ==========================================
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# ==========================================
+# FRONTEND - REACT / TYPESCRIPT / VITE
+# ==========================================
+**/node_modules/
+**/dist/
+**/dist-ssr/
+**/coverage/
+**/*.tsbuildinfo
+
+# npm / yarn / pnpm logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ==========================================
+# BACKEND - JAVA / MAVEN / SPRING BOOT
+# ==========================================
+**/target/
+**/*.class
+**/*.jar
+**/*.war
+
+# ==========================================
+# LOG FILES
+# ==========================================
+*.log
+logs/
+
+# ==========================================
+# IDE AND EDITOR FILES
+# ==========================================
+.idea/
+.vscode/
+*.iml
+*.suo
+*.user
+*.sw?
+
+# ==========================================
+# OPERATING SYSTEM FILES
+# ==========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# LOCAL CONFIGURATION
+# ==========================================
+*.local
+
+# ==========================================
+# OPTIONAL DEPLOYMENT TOOL CACHES
+# ==========================================
+.vercel/
+.netlify/
+
+# ==========================================
+# BACKUP FILES
+# ==========================================
+*.bak
+*.tmp
+*.swp
+
+# Local and cloud database credentials
+**/application-local.properties
+**/application-railway.properties
