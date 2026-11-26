@@ -73,4 +73,3 @@ Desktop.ini
 
 # Local and cloud database credentials
 **/application-local.properties
-**/application-railway.properties
