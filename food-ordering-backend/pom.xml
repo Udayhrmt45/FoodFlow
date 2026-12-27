@@ -63,20 +63,21 @@
     		<artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
     		<version>3.1.1</version>
 		</dependency>
-		<!-- Source: https://mvnrepository.com/artifact/org.testng/testng -->
-		<dependency>
-    		<groupId>org.testng</groupId>
-    		<artifactId>testng</artifactId>
-    		<version>7.12.0</version>
-    		<scope>test</scope>
-		</dependency>
-		<!-- Source: https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java -->
-		<dependency>
-    		<groupId>org.seleniumhq.selenium</groupId>
-    		<artifactId>selenium-java</artifactId>
-    		<version>4.51.0</version>
-    		<scope>compile</scope>
-		</dependency>
+		
+		<!-- JUnit, Mockito, assertions and general test utilities -->
+	    <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+
+        <!-- Spring MVC and MockMvc testing support -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-webmvc-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+
 	</dependencies>
 
 	<build>
